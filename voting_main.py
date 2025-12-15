@@ -5,7 +5,7 @@ How to use QComboBox: https://www.pythonguis.com/docs/qcombobox/
 """
 
 import sys
-from PySide6.QtWidgets import QApplication, QWidget
+from PyQt6.QtWidgets import QApplication, QWidget
 from voting_gui import Ui_Form
 import voting_logic as logic  
 
